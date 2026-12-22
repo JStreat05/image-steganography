@@ -1,6 +1,6 @@
 # Hidden in Plain Sight: Secret Messages Inside Images
 
-Image steganography that hides a text message inside a photo so that it survives JPEG compression, cropping, and even an Instagram upload.
+Image steganography that hides a text message inside a photo so that it survives JPEG compression down to quality 50, cropping, and even an Instagram upload.
 
 Team project with Amir Winfield. I built the frequency-domain (DCT) embedding, the error correction, and the robustness experiments. Amir built the LSB baseline evaluation, the steganalysis, and the Instagram test.
 
